@@ -35,22 +35,12 @@ focus: Web Development, AI/ML, Python
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**Deep Thought AI**](https://github.com/ardelyo/deep-thought-ai) | Multi-agent AI system for complex problem solving | Python, Gemini API, FastAPI |
-| [**Portfolio V2**](https://github.com/ardelyo/portfolio-v2) | Personal portfolio with modern design | Next.js, TypeScript, Tailwind |
-| [**CodeX AI Assistant**](https://github.com/ardelyo/CodeX-AI-File-Assistant) | AI-powered file management tool | Python, OpenAI API |
-
----
-
 ### 📫 Connect
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tahubulatlio12@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=safari&logoColor=white)](https://bit.ly/ardelyo)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=safari&logoColor=white)](https://ardelyo.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ardelyo)
 
 </div>
